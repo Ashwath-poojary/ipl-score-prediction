@@ -1,0 +1,163 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(120deg,#1e3c72,#2a5298);
+    min-height:100vh;
+    color:white;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    width:100%;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background: rgba(0,0,0,0.3);
+}
+
+.navbar h2{
+    margin:0;
+}
+
+.btn{
+    background:white;
+    color:#1e3c72;
+    padding:8px 15px;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#ddd;
+}
+
+
+/* =========================
+   HOME PAGE
+========================= */
+
+.home-container{
+    text-align:center;
+    margin-top:150px;
+}
+
+.home-container h1{
+    font-size:40px;
+}
+
+.home-container p{
+    font-size:18px;
+}
+
+
+/* =========================
+   PREDICTION FORM
+========================= */
+
+.form-container{
+    width:400px;
+    margin:60px auto;
+    padding:30px;
+    background: rgba(255,255,255,0.1);
+    border-radius:10px;
+    text-align:center;
+}
+
+.form-container h2{
+    margin-bottom:20px;
+}
+
+form select,
+form input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:5px;
+    border:none;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:white;
+    color:#1e3c72;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#ddd;
+}
+
+.result{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+
+/* =========================
+   LOGIN & REGISTER PAGE
+========================= */
+
+.container{
+    width:350px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.3);
+    text-align:center;
+    margin:auto;
+    margin-top:120px;
+    color:black;
+}
+
+.container h2{
+    margin-bottom:20px;
+}
+
+.container input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.container button{
+    width:100%;
+    padding:10px;
+    background:#1e3c72;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.container button:hover{
+    background:#16335f;
+}
+
+.container a{
+    text-decoration:none;
+    color:#1e3c72;
+    font-size:14px;
+}
+
+.container a:hover{
+    text-decoration:underline;
+}

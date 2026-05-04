@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predict Score</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>IPL SCORE</h2>
+    <a href="/" class="btn">Home</a>
+</div>
+
+<div class="form-container">
+
+    <h2>Enter Match Details</h2>
+
+    <form action="/predict" method="POST">
+
+        <!-- Batting Team -->
+        <select name="batting_team" required>
+            <option value="">Select Batting Team</option>
+            <option>Chennai Super Kings</option>
+            <option>Delhi Daredevils</option>
+            <option>Kings XI Punjab</option>
+            <option>Kolkata Knight Riders</option>
+            <option>Mumbai Indians</option>
+            <option>Rajasthan Royals</option>
+            <option>Royal Challengers Bangalore</option>
+            <option>Sunrisers Hyderabad</option>
+        </select>
+
+        <!-- Bowling Team -->
+        <select name="bowling_team" required>
+            <option value="">Select Bowling Team</option>
+            <option>Chennai Super Kings</option>
+            <option>Delhi Daredevils</option>
+            <option>Kings XI Punjab</option>
+            <option>Kolkata Knight Riders</option>
+            <option>Mumbai Indians</option>
+            <option>Rajasthan Royals</option>
+            <option>Royal Challengers Bangalore</option>
+            <option>Sunrisers Hyderabad</option>
+        </select>
+
+        <!-- Match Details -->
+        <input type="number" step="0.1" name="overs" placeholder="Overs" required>
+        <input type="number" name="runs" placeholder="Current Runs" required>
+        <input type="number" name="wickets" placeholder="Wickets Fallen" required>
+        <input type="number" name="runs_last_5" placeholder="Runs in Last 5 Overs" required>
+        <input type="number" name="wickets_last_5" placeholder="Wickets in Last 5 Overs" required>
+
+        <button type="submit">Predict Score</button>
+    </form>
+
+    <h3 class="result">
+        {{ prediction_text }}
+    </h3>
+
+</div>
+
+</body>
+</html>
