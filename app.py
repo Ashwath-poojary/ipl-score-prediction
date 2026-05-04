@@ -1,7 +1,6 @@
 from flask import Flask, render_template, request, redirect, url_for, session
 import pickle
 import numpy as np
-from supabase_config import supabase
 from hashlib import sha256
 
 
