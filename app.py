@@ -3,8 +3,7 @@ import pickle
 import numpy as np
 from supabase_config import supabase
 from hashlib import sha256
-app = Flask(__name__)
-app.secret_key = "secret123"
+
 
 #creating a object for the class flask
 app=Flask(__name__)
